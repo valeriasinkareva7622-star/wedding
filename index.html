@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+       
+    <header class="invite-header">
+        <h1>Приглашение на свадьбу</h1>
+        <div class="divider">
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Фото -->
+    <div class="photos">
+        <img src="Lera.jpg" class="photo small">
+        <img src="vmeste.jpg" class="photo big">
+        <img src="Nazar.jpg" class="photo small">
+        <div class="names">Valeria & Nazar</div>
+    </div>
+
+
+    <!-- Музыка -->
+    <section>
+        <button onclick="toggleMusic()" class="music-btn">Play Music</button>
+        <audio id="music" src="music.mp3"></audio>
+    </section>
+
+    <!-- Календарь -->
+    <section class="calendar">
+        <h2>May 2028</h2>
+        <div class="days" id="calendar"></div>
+    </section>
+
+    <!-- Локация -->
+    <section class="location">
+        <h2>Location</h2>
+        <p>Wedding Hall, Helsinki</p>
+    </section>
+
+    <!-- Тайминг -->
+    <section>
+        <h2>Timeline</h2>
+        <p>(мы добавим позже)</p>
+    </section>
+
+    <!-- Dress code -->
+    <section>
+        <h2>Dress Code</h2>
+        <div class="colors">
+            <div class="color" style="background:#e8cfcf"></div>
+            <div class="color" style="background:#d6b3b3"></div>
+            <div class="color" style="background:#c89f9f"></div>
+        </div>
+    </section>
+
+    <!-- Форма -->
+    <section>
+        <h2>Guest Form</h2>
+        <form id="guestForm">
+            <input type="text" placeholder="Name" required>
+            <input type="text" placeholder="Surname" required>
+            <input type="text" placeholder="Plus one?">
+            <input type="text" placeholder="Allergies?">
+
+            <select required>
+                <option value="">Will you attend?</option>
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
